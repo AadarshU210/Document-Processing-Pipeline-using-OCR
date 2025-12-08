@@ -1,0 +1,53 @@
+####################################
+# Python
+####################################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+dist/
+build/
+*.env
+####################################
+# Virtual Environment (venv)
+####################################
+Backend/app/.venv/
+.venv/
+venv/
+
+####################################
+# FastAPI-Uvicorn temp stuff
+####################################
+*.log
+*.sqlite3
+
+####################################
+# Upload directories (DO NOT COMMIT)
+####################################
+Backend/uploads/
+Backend/pages_raw/
+Backend/pages_enhanced/
+
+####################################
+# Cache / Temp
+####################################
+.cache/
+.ipynb_checkpoints/
+.mypy_cache/
+pytest_cache/
+
+####################################
+# IDE / Editor stuff
+####################################
+.vscode/
+.idea/
+
+####################################
+# OS junk
+####################################
+.DS_Store
+Thumbs.db
+desktop.ini
